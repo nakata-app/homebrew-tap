@@ -11,5 +11,6 @@ Installs the Apple-notarized **Nakata Desktop** (macOS, Apple Silicon) published
 The cask pins the download SHA-256 (`8f59cf00...a8a7` for v0.1.34), and the
 `.dmg` passes `spctl --assess` as `Notarized Developer ID`.
 
-Nakata is closed-source (free single-agent BYOK core). Reproducible benchmark
+Nakata is Apache-2.0 open source ([`nakata-app/nakata`](https://github.com/nakata-app/nakata))
+and free forever with your own model key (BYOK). Reproducible benchmark
 harness: [`nakata-app/nakata-bench`](https://github.com/nakata-app/nakata-bench).

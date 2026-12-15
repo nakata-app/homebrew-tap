@@ -7,7 +7,7 @@ cask "nakata" do
   url "https://github.com/nakata-app/nakata-releases/releases/download/v#{version}/Nakata_#{version}_#{arch}.dmg"
   name "Nakata"
   desc "Local-first AI coding agent desktop app with bundled CLI (bring your own key)"
-  homepage "https://github.com/nakata-app/nakata-releases"
+  homepage "https://github.com/nakata-app/nakata"
 
   livecheck do
     url :url
@@ -22,8 +22,9 @@ cask "nakata" do
   zap trash: "~/Library/Application Support/com.nakata.desktop"
 
   caveats <<~EOS
-    Nakata is closed-source software. The single-agent core is free forever with
-    your own API key (OpenAI, Anthropic, DeepSeek) or a local Ollama model, and
-    no account is required. The app is Developer ID signed and Apple notarized.
+    Nakata is Apache-2.0 open-source software (https://github.com/nakata-app/nakata).
+    It is free forever with your own API key (OpenAI, Anthropic, DeepSeek, OpenRouter)
+    or a local Ollama model, and no account is required. This macOS desktop build is
+    Developer ID signed and Apple notarized.
   EOS
 end
